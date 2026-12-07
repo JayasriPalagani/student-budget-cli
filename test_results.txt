@@ -1,0 +1,27 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_category_can_contain_spaces (tests.ParseEntryTests.test_category_can_contain_spaces) ... ok
+test_rejects_malformed_and_nonnumeric (tests.ParseEntryTests.test_rejects_malformed_and_nonnumeric) ... ok
+test_rejects_nonfinite (tests.ParseEntryTests.test_rejects_nonfinite) ... ok
+test_rejects_zero_negative_and_subcent_rounding_to_zero (tests.ParseEntryTests.test_rejects_zero_negative_and_subcent_rounding_to_zero) ... ok
+test_rounds_half_up_to_cents (tests.ParseEntryTests.test_rounds_half_up_to_cents) ... ok
+test_valid_entry_and_category_normalization (tests.ParseEntryTests.test_valid_entry_and_category_normalization) ... ok
+test_average_is_only_defined_for_nonempty_session (tests.ReportTests.test_average_is_only_defined_for_nonempty_session) ... ok
+test_empty_session (tests.ReportTests.test_empty_session) ... ok
+test_exact_limit_has_no_over_budget (tests.ReportTests.test_exact_limit_has_no_over_budget) ... ok
+test_exceeded_limit_sample (tests.ReportTests.test_exceeded_limit_sample) ... ok
+test_fractional_entries_are_rounded_before_totalling (tests.ReportTests.test_fractional_entries_are_rounded_before_totalling) ... ok
+test_limit_validation (tests.ReportTests.test_limit_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.005s
+
+OK

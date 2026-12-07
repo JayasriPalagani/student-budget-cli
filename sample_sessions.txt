@@ -1,0 +1,27 @@
+SESSION 1 — over budget
+Command: python budget.py --limit 180
+Input:
+food 120
+travel 80
+done
+Expected total: 200.00
+Expected warning: Over budget by 20.00
+
+SESSION 2 — empty
+Command: python budget.py --limit 180
+Input:
+done
+Expected total: 0.00
+Expected count: 0
+Expected average: not displayed
+
+SESSION 3 — invalid input followed by exact limit
+Command: python budget.py --limit 180
+Input:
+food many
+food -10
+food 120
+travel 60
+done
+Expected total: 180.00
+Expected warning: not displayed
